@@ -7,7 +7,7 @@ permalink: /recipes/
 <section class="recipes-index">
   <h1>Recipes</h1>
   <p class="recipes-intro">
-    Everything I know about cooking I learned by getting the order wrong: onions too fast, acid too early, salt too late. These are the versions that worked, written down while I still remember why.
+    Most of these began on a Sunday, cooking without a plan from whatever was in the fridge, and only got written down once a second or third go came out the way I wanted. Sauces and bases keep in jars through the week, so a weeknight is mostly assembly: tahini over roast cauliflower, confit chillies on eggs, the ragù on whatever pasta is left. The roots are Italian and the spices mostly Ottolenghi's; I write each one up like a lab protocol, because otherwise by Wednesday I've forgotten what I did.
   </p>
 
   <div class="recipe-filters" id="recipe-filters">
