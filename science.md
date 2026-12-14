@@ -18,15 +18,19 @@ It started at Imperial, in synthetic biology and iGEM, taking living systems apa
 
 # Publications
 
-*[Google Scholar](https://scholar.google.com/citations?user=C8ldqvkAAAAJ&hl=en) · 180+ citations*
+*[Google Scholar](https://scholar.google.com/citations?user=C8ldqvkAAAAJ&hl=en) · 245 citations*
 
 ### Peer-reviewed
 
-- **Scarampi, A.**, Cremer, J., Soyer, O.S. (2026). Community metabolism in dynamic redox landscapes. *Current Opinion in Microbiology*. [DOI](https://doi.org/10.1016/j.mib.2026.102804)
+- Kosmützky, D., Wey, L.T., Nikkanen, L., Ferenczi, A., Lawrence, J.M., **Scarampi, A.**, Molnar, A., Allahverdiyeva, Y., Howe, C.J. (2026). Cytochrome c6A is important for growth in fluctuating light and maintenance of the photosynthetic redox balance in *Chlamydomonas reinhardtii*. *New Phytologist*. [DOI](https://doi.org/10.1111/nph.71778)
+
+- Marquiegui-Alvaro, A., Kottara, A., Thomas, M.J.N., **Scarampi, A.**, Chacón, M., Brockhurst, M.A., Dixon, N. (2026). Using auxotrophic donor strains to explore pQBR57 plasmid host range among environmental soil bacterial isolates. *Microbiology*, 172(7), 001737.
+
+- **Scarampi, A.**, Cremer, J., Soyer, O.S. (2026). Community metabolism in dynamic redox landscapes. *Current Opinion in Microbiology*, 93, 102804. [DOI](https://doi.org/10.1016/j.mib.2026.102804)
 
 - **Scarampi, A.**, Lawrence, J.M., Bombelli, P., Kosmützky, D., Zhang, J.Z., Howe, C.J. (2025). Polyploid cyanobacterial genomes provide a reservoir of mutations, allowing rapid evolution of herbicide resistance. *Current Biology*, 35(7), 1549–1561.e3. [DOI](https://doi.org/10.1016/j.cub.2025.02.044)
 
-- Lawrence, J.M., Albertini, E., **Scarampi, A.**, Bombelli, P., Giron, L.B., Kuzmich, L., Howe, C.J. (2024). Algal biomusic generation. *Applied Phycology*, 5(1). [DOI](https://doi.org/10.1080/26388081.2024.2434476)
+- Lawrence, J.M., Albertini, E., **Scarampi, A.**, Bombelli, P., Giron, L.B., Kuzmich, L., Howe, C.J. (2024). Algal biomusic generation. *Applied Phycology*, 6(1), 9–20. [DOI](https://doi.org/10.1080/26388081.2024.2434476)
 
 - Lawrence, J.M., Egan, R.M., Hoefer, T., **Scarampi, A.**, Shang, L., Howe, C.J., Zhang, J.Z. (2023). Rewiring photosynthetic electron transport chains for solar energy conversion. *Nature Reviews Bioengineering*, 1, 887–905. [DOI](https://doi.org/10.1038/s44222-023-00093-x)
 
@@ -39,10 +43,6 @@ It started at Imperial, in synthetic biology and iGEM, taking living systems apa
 - Poon, R.N., Cremin, K., **Scarampi, A.**, Coates, M., Théry, A., Soyer, O.S. (2026). Emergent particle collection by cyanobacteria through gliding motility and filament buckling. *eLife* (reviewed preprint). [DOI](https://doi.org/10.7554/eLife.112517.1)
 
 - **Scarampi, A.**, Duxbury, S.J.N., Coates, M., Eren, A.M., Soyer, O.S. (2026). Enrichment of convergent metabolic functions in microbial communities through imposed and emergent environmental niches. *bioRxiv*. [DOI](https://doi.org/10.64898/2026.02.11.705344)
-
-- Kosmuetzky, D., Wey, L.T., Nikkanen, L., Ferenczi, A., Lawrence, J.M., **Scarampi, A.** *et al.* (2026). A conserved photosynthetic cytochrome enhances growth in fluctuating light. *bioRxiv*. [DOI](https://doi.org/10.64898/2026.02.13.705717)
-
-- Marquiegui-Alvaro, A., Kottara, A., Thomas, M.J.N., **Scarampi, A.**, Chacon, M., Brockhurst, M.A., Dixon, N. (2026). Using auxotrophic donor strains to explore pQBR57 plasmid host range among environmental soil bacterial isolates. *bioRxiv*. [DOI](https://doi.org/10.64898/2026.02.11.702040)
 
 - Duxbury, S., **Scarampi, A.**, Coates, M., Soyer, O.S. (2025). Culturing and Long-term Preservation of Cyanobacterial Communities from Environmental Samples.
 
